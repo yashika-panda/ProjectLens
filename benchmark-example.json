@@ -1,0 +1,106 @@
+{
+  "k": 3,
+  "cases": 8,
+  "recall": 1.0,
+  "mrr": 1.0,
+  "abstention": 1.0,
+  "latency_ms": 2.0387,
+  "rows": [
+    {
+      "question": "How does Campus Helpdesk protect personal student information?",
+      "expected": [
+        "campus"
+      ],
+      "found": [
+        "campus"
+      ],
+      "recall": 1.0,
+      "rr": 1.0,
+      "latency_ms": 3.62,
+      "correct_abstention": null
+    },
+    {
+      "question": "What does Campus Helpdesk do before generating an answer?",
+      "expected": [
+        "campus"
+      ],
+      "found": [
+        "campus"
+      ],
+      "recall": 1.0,
+      "rr": 1.0,
+      "latency_ms": 1.34,
+      "correct_abstention": null
+    },
+    {
+      "question": "Which vector retrieval method does Library Discovery use?",
+      "expected": [
+        "library"
+      ],
+      "found": [
+        "library"
+      ],
+      "recall": 1.0,
+      "rr": 1.0,
+      "latency_ms": 2.39,
+      "correct_abstention": null
+    },
+    {
+      "question": "How are search results evaluated with reciprocal rank and recall?",
+      "expected": [
+        "library"
+      ],
+      "found": [
+        "library"
+      ],
+      "recall": 1.0,
+      "rr": 1.0,
+      "latency_ms": 1.4,
+      "correct_abstention": null
+    },
+    {
+      "question": "What steps belong in the incident runbook procedure?",
+      "expected": [
+        "incident"
+      ],
+      "found": [
+        "incident"
+      ],
+      "recall": 1.0,
+      "rr": 1.0,
+      "latency_ms": 2.63,
+      "correct_abstention": null
+    },
+    {
+      "question": "How does Incident Triage handle missing evidence?",
+      "expected": [
+        "incident"
+      ],
+      "found": [
+        "incident"
+      ],
+      "recall": 1.0,
+      "rr": 1.0,
+      "latency_ms": 2.17,
+      "correct_abstention": null
+    },
+    {
+      "question": "What is the population of Antarctica?",
+      "expected": [],
+      "found": [],
+      "recall": null,
+      "rr": null,
+      "latency_ms": 1.57,
+      "correct_abstention": true
+    },
+    {
+      "question": "Who won the FIFA World Cup in 1998?",
+      "expected": [],
+      "found": [],
+      "recall": null,
+      "rr": null,
+      "latency_ms": 1.19,
+      "correct_abstention": true
+    }
+  ]
+}
